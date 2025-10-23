@@ -1,0 +1,5 @@
+[ 2025-10-22 17:29:41,818 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 17:29:41,824 ] 125 root - INFO - --- Starting Standalone Model Trainer Test ---
+[ 2025-10-22 17:29:41,825 ] 57 root - INFO - Model Trainer component initialized.
+[ 2025-10-22 17:29:41,825 ] 70 root - INFO - Loading transformed train array from: artifacts/<YOUR_LATEST_DATA_TRANSFORMATION_FOLDER>\train.npy
+[ 2025-10-22 17:29:41,825 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\model_training.py] line number [71] error message [Error during model training: [Errno 22] Invalid argument: 'artifacts/<YOUR_LATEST_DATA_TRANSFORMATION_FOLDER>\\train.npy']

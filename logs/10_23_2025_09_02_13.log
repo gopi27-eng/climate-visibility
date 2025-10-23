@@ -1,0 +1,10 @@
+[ 2025-10-23 09:02:13,606 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 09:02:13,608 ] 104 root - INFO - --- Standalone execution of Model Trainer started ---
+[ 2025-10-23 09:02:13,608 ] 27 root - INFO - Initializing Model Trainer component.
+[ 2025-10-23 09:02:13,608 ] 46 root - INFO - Starting Model Training process...
+[ 2025-10-23 09:02:13,714 ] 74 root - INFO - Best model found: Decision Tree Regressor with R2 Score: 1.0
+[ 2025-10-23 09:02:13,715 ] 80 root - INFO - Best trained model saved LOCALLY to: C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_artifact\model.pkl
+[ 2025-10-23 09:02:13,716 ] 31 root - INFO - Connecting to S3 in region: eu-north-1...
+[ 2025-10-23 09:02:13,823 ] 39 root - INFO - Uploading C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_artifact\model.pkl to s3://climate-visiblity/Decision_Tree_Regressor_R2_1.0000_model.pkl
+[ 2025-10-23 09:02:15,408 ] 45 root - INFO - File uploaded successfully. S3 URI: s3://climate-visiblity/Decision_Tree_Regressor_R2_1.0000_model.pkl
+[ 2025-10-23 09:02:15,411 ] 112 root - INFO - --- Model Training SUCCESSFUL. Model uploaded to S3: s3://climate-visiblity/Decision_Tree_Regressor_R2_1.0000_model.pkl ---

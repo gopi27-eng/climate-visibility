@@ -1,0 +1,13 @@
+[ 2025-10-23 09:42:27,980 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 09:42:30,229 ] 30 root - INFO - =====================================================================
+[ 2025-10-23 09:42:30,230 ] 31 root - INFO - >>>>>>>>>>>>>>>> STARTING TRAINING PIPELINE EXECUTION <<<<<<<<<<<<<<<<<
+[ 2025-10-23 09:42:30,230 ] 32 root - INFO - =====================================================================
+[ 2025-10-23 09:42:30,230 ] 37 root - INFO - Starting Data Ingestion...
+[ 2025-10-23 09:42:30,230 ] 31 root - INFO - Initializing Data Ingestion component.
+[ 2025-10-23 09:42:30,249 ] 40 root - INFO - Starting data retrieval/read process...
+[ 2025-10-23 09:42:30,250 ] 45 root - INFO - Data Ingestion Artifact Directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact
+[ 2025-10-23 09:42:30,251 ] 57 root - INFO - Data successfully loaded. Shape: (100, 4)
+[ 2025-10-23 09:42:30,255 ] 62 root - INFO - Raw data saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\raw.csv
+[ 2025-10-23 09:42:30,259 ] 71 root - INFO - Train and test data split and saved successfully.
+[ 2025-10-23 09:42:30,259 ] 92 root - ERROR - FATAL ERROR: Training Pipeline execution failed. Error: too many values to unpack (expected 3)
+[ 2025-10-23 09:42:30,259 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\pipeline\train_pipeline.py] line number [44] error message [too many values to unpack (expected 3)]

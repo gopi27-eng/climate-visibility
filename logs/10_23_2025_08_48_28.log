@@ -1,0 +1,13 @@
+[ 2025-10-23 08:48:28,497 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 08:48:28,498 ] 154 root - INFO - --- Standalone execution of Data Transformation started ---
+[ 2025-10-23 08:48:28,498 ] 35 root - INFO - Initializing Data Transformation component.
+[ 2025-10-23 08:48:28,498 ] 89 root - INFO - Starting Data Transformation process...
+[ 2025-10-23 08:48:28,545 ] 98 root - INFO - Train data loaded from: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\train.csv
+[ 2025-10-23 08:48:28,547 ] 64 root - INFO - Categorical columns encoded: ['station_id']
+[ 2025-10-23 08:48:28,548 ] 65 root - INFO - Numerical columns scaled: ['temperature', 'visibility']
+[ 2025-10-23 08:48:28,548 ] 111 root - INFO - Obtained preprocessing object.
+[ 2025-10-23 08:48:28,635 ] 124 root - INFO - Transformed arrays created and stacked with target.
+[ 2025-10-23 08:48:28,636 ] 128 root - INFO - Transformation artifact directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact
+[ 2025-10-23 08:48:28,637 ] 133 root - INFO - Transformed data saved successfully.
+[ 2025-10-23 08:48:28,656 ] 138 root - INFO - Preprocessor object saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact\preprocessor.pkl
+[ 2025-10-23 08:48:28,656 ] 169 root - INFO - --- Data Transformation SUCCESSFUL. Artifacts in: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact ---

@@ -1,0 +1,6 @@
+[ 2025-10-22 15:48:46,947 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 15:48:47,038 ] 26 root - INFO - Data Ingestion component initialized and artifact directory created.
+[ 2025-10-22 15:48:47,038 ] 32 root - INFO - Starting data ingestion from MongoDB Atlas.
+[ 2025-10-22 15:48:48,001 ] 39 ClimateVisibilityLogger - INFO - Successfully connected to MongoDB.
+[ 2025-10-22 15:48:48,002 ] 47 ClimateVisibilityLogger - INFO - Using database: climate_visiblity
+[ 2025-10-22 15:48:48,002 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\data_ingestion.py] line number [40] error message [Error during Data Ingestion: 'MongoDBOperation' object has no attribute 'get_all_records']

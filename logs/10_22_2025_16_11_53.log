@@ -1,0 +1,7 @@
+[ 2025-10-22 16:11:53,617 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 16:11:53,737 ] 26 root - INFO - Data Ingestion component initialized and artifact directory created.
+[ 2025-10-22 16:11:53,737 ] 32 root - INFO - Starting data ingestion from MongoDB Atlas.
+[ 2025-10-22 16:11:53,737 ] 29 root - ERROR - MONGO_DB_URL environment variable is NOT set.
+[ 2025-10-22 16:11:53,737 ] 47 root - ERROR - An unexpected error occurred during MongoDB client initialization: MONGO_DB_URL environment variable is not set. Cannot establish database connection.
+[ 2025-10-22 16:11:53,743 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\database\mongodb_ops.py] line number [30] error message [An unexpected error occurred during MongoDB client initialization: MONGO_DB_URL environment variable is not set. Cannot establish database connection.]
+[ 2025-10-22 16:11:53,744 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\data_ingestion.py] line number [36] error message [Error during Data Ingestion: Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\database\mongodb_ops.py] line number [30] error message [An unexpected error occurred during MongoDB client initialization: MONGO_DB_URL environment variable is not set. Cannot establish database connection.]]

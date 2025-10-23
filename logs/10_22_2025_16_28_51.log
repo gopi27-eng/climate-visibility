@@ -1,0 +1,7 @@
+[ 2025-10-22 16:28:51,513 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 16:28:51,514 ] 20 root - INFO - Starting local CSV data ingestion to MongoDB.
+[ 2025-10-22 16:28:51,655 ] 27 root - INFO - Successfully read CSV with 75083 records.
+[ 2025-10-22 16:28:52,700 ] 37 root - INFO - Successfully connected to MongoDB Atlas.
+[ 2025-10-22 16:28:52,701 ] 41 root - INFO - Clearing existing documents from visiblity...
+[ 2025-10-22 16:28:52,753 ] 45 root - INFO - Inserting 75083 new documents into MongoDB...
+[ 2025-10-22 16:29:04,979 ] 48 root - INFO - Data ingestion to MongoDB successful! Inserted 75083 records.

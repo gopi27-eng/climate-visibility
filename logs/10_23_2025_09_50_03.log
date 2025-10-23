@@ -1,0 +1,26 @@
+[ 2025-10-23 09:50:03,877 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 09:50:06,341 ] 30 root - INFO - =====================================================================
+[ 2025-10-23 09:50:06,342 ] 31 root - INFO - >>>>>>>>>>>>>>>> STARTING TRAINING PIPELINE EXECUTION <<<<<<<<<<<<<<<<<
+[ 2025-10-23 09:50:06,342 ] 32 root - INFO - =====================================================================
+[ 2025-10-23 09:50:06,342 ] 37 root - INFO - Starting Data Ingestion...
+[ 2025-10-23 09:50:06,342 ] 25 root - INFO - Initializing Data Ingestion component.
+[ 2025-10-23 09:50:06,361 ] 34 root - INFO - Starting data retrieval/read process...
+[ 2025-10-23 09:50:06,361 ] 38 root - INFO - Data Ingestion Artifact Directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact
+[ 2025-10-23 09:50:06,362 ] 47 root - INFO - Data successfully loaded. Shape: (100, 4)
+[ 2025-10-23 09:50:06,366 ] 51 root - INFO - Raw data saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\raw.csv
+[ 2025-10-23 09:50:06,371 ] 60 root - INFO - Train and test data split and saved successfully.
+[ 2025-10-23 09:50:06,371 ] 46 root - INFO - Data Ingestion complete. Train Path: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\train.csv, Test Path: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\test.csv
+[ 2025-10-23 09:50:06,371 ] 47 root - INFO - --------------------------------------------------
+[ 2025-10-23 09:50:06,371 ] 52 root - INFO - Starting Data Transformation...
+[ 2025-10-23 09:50:06,371 ] 29 root - INFO - Initializing Data Transformation component.
+[ 2025-10-23 09:50:06,372 ] 70 root - INFO - Starting Data Transformation process...
+[ 2025-10-23 09:50:06,379 ] 74 root - INFO - Train data loaded from: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\train.csv
+[ 2025-10-23 09:50:06,379 ] 75 root - INFO - Test data loaded from: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\test.csv
+[ 2025-10-23 09:50:06,381 ] 48 root - INFO - Categorical columns encoded: ['station_id']
+[ 2025-10-23 09:50:06,381 ] 49 root - INFO - Numerical columns scaled: ['temperature', 'visibility']
+[ 2025-10-23 09:50:06,381 ] 86 root - INFO - Obtained preprocessing object.
+[ 2025-10-23 09:50:06,402 ] 95 root - INFO - Transformation artifact directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact
+[ 2025-10-23 09:50:06,405 ] 99 root - INFO - Transformed data saved successfully.
+[ 2025-10-23 09:50:06,406 ] 103 root - INFO - Preprocessor object saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact\preprocessor.pkl
+[ 2025-10-23 09:50:06,407 ] 92 root - ERROR - FATAL ERROR: Training Pipeline execution failed. Error: too many values to unpack (expected 4)
+[ 2025-10-23 09:50:06,407 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\pipeline\train_pipeline.py] line number [59] error message [too many values to unpack (expected 4)]

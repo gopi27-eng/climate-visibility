@@ -1,0 +1,6 @@
+[ 2025-10-22 15:42:52,189 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 15:42:52,216 ] 89 ClimateVisibilityLogger - INFO - Running Data Ingestion Module directly.
+[ 2025-10-22 15:42:52,218 ] 37 ClimateVisibilityLogger - INFO - Artifacts directory created/exists at: artifacts
+[ 2025-10-22 15:42:52,219 ] 47 ClimateVisibilityLogger - INFO - Starting Data Ingestion process...
+[ 2025-10-22 15:42:52,219 ] 54 ClimateVisibilityLogger - ERROR - Source CSV not found at: Data\data.csv
+[ 2025-10-22 15:42:52,220 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\data_ingestion.py] line number [56] error message [Missing source file: Data\data.csv]

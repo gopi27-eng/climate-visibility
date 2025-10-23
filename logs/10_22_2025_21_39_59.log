@@ -1,0 +1,31 @@
+[ 2025-10-22 21:39:59,887 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 21:40:01,070 ] 19 root - INFO - =====================================================================
+[ 2025-10-22 21:40:01,070 ] 20 root - INFO - >>>>>>>>>>>>>>>> STARTING TRAINING PIPELINE EXECUTION <<<<<<<<<<<<<<<<<
+[ 2025-10-22 21:40:01,070 ] 21 root - INFO - =====================================================================
+[ 2025-10-22 21:40:01,070 ] 26 root - INFO - Starting Data Ingestion...
+[ 2025-10-22 21:40:01,088 ] 26 root - INFO - Data Ingestion component initialized and artifact directory created.
+[ 2025-10-22 21:40:01,088 ] 32 root - INFO - Starting data ingestion from MongoDB Atlas.
+[ 2025-10-22 21:40:02,177 ] 37 root - INFO - Successfully connected to MongoDB Atlas.
+[ 2025-10-22 21:40:02,177 ] 61 root - INFO - Attempting to retrieve all records from climate_visiblity.visiblity
+[ 2025-10-22 21:40:07,194 ] 73 root - INFO - Successfully retrieved 75083 records from MongoDB.
+[ 2025-10-22 21:40:07,307 ] 57 root - INFO - Successfully fetched data from MongoDB and converted to DataFrame.
+[ 2025-10-22 21:40:07,476 ] 62 root - INFO - Raw data saved to C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_20251022_214001\raw.csv
+[ 2025-10-22 21:40:07,476 ] 65 root - INFO - Initiating train-test split.
+[ 2025-10-22 21:40:07,662 ] 72 root - INFO - Train data saved to C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_20251022_214001\train.csv
+[ 2025-10-22 21:40:07,662 ] 73 root - INFO - Test data saved to C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_20251022_214001\test.csv
+[ 2025-10-22 21:40:07,662 ] 75 root - INFO - Data Ingestion complete.
+[ 2025-10-22 21:40:07,689 ] 35 root - INFO - Data Ingestion complete.
+[ 2025-10-22 21:40:07,689 ] 36 root - INFO - --------------------------------------------------
+[ 2025-10-22 21:40:07,689 ] 41 root - INFO - Starting Data Transformation...
+[ 2025-10-22 21:40:07,689 ] 29 root - INFO - Data Transformation component initialized (running without external config).
+[ 2025-10-22 21:40:07,689 ] 77 root - INFO - Starting data transformation process.
+[ 2025-10-22 21:40:07,809 ] 83 root - INFO - Train data loaded from: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_20251022_214001\train.csv
+[ 2025-10-22 21:40:07,811 ] 94 root - INFO - Dropped 'DATE' column before splitting.
+[ 2025-10-22 21:40:07,812 ] 103 root - INFO - Input features and target variables separated.
+[ 2025-10-22 21:40:07,813 ] 66 root - INFO - Preprocessing ColumnTransformer object created successfully.
+[ 2025-10-22 21:40:07,813 ] 108 root - INFO - Applying preprocessing object to training data (fit_transform)...
+[ 2025-10-22 21:40:07,868 ] 111 root - INFO - Applying preprocessing object to testing data (transform)...
+[ 2025-10-22 21:40:07,889 ] 118 root - INFO - Data transformed and combined into numpy arrays.
+[ 2025-10-22 21:40:07,889 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\data_transformation.py] line number [124] error message [Error during data transformation: 'NoneType' object has no attribute 'preprocessor_obj_file_path']
+[ 2025-10-22 21:40:07,889 ] 75 root - ERROR - FATAL ERROR: Training Pipeline failed at component. Error: Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\data_transformation.py] line number [124] error message [Error during data transformation: 'NoneType' object has no attribute 'preprocessor_obj_file_path']
+[ 2025-10-22 21:40:07,889 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\pipeline\train_pipeline.py] line number [45] error message [Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\data_transformation.py] line number [124] error message [Error during data transformation: 'NoneType' object has no attribute 'preprocessor_obj_file_path']]

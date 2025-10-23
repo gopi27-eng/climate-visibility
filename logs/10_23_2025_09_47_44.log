@@ -1,0 +1,17 @@
+[ 2025-10-23 09:47:44,716 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 09:47:47,165 ] 30 root - INFO - =====================================================================
+[ 2025-10-23 09:47:47,165 ] 31 root - INFO - >>>>>>>>>>>>>>>> STARTING TRAINING PIPELINE EXECUTION <<<<<<<<<<<<<<<<<
+[ 2025-10-23 09:47:47,165 ] 32 root - INFO - =====================================================================
+[ 2025-10-23 09:47:47,165 ] 37 root - INFO - Starting Data Ingestion...
+[ 2025-10-23 09:47:47,165 ] 25 root - INFO - Initializing Data Ingestion component.
+[ 2025-10-23 09:47:47,184 ] 34 root - INFO - Starting data retrieval/read process...
+[ 2025-10-23 09:47:47,184 ] 38 root - INFO - Data Ingestion Artifact Directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact
+[ 2025-10-23 09:47:47,185 ] 47 root - INFO - Data successfully loaded. Shape: (100, 4)
+[ 2025-10-23 09:47:47,189 ] 51 root - INFO - Raw data saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\raw.csv
+[ 2025-10-23 09:47:47,197 ] 60 root - INFO - Train and test data split and saved successfully.
+[ 2025-10-23 09:47:47,197 ] 46 root - INFO - Data Ingestion complete. Train Path: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\train.csv, Test Path: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\test.csv
+[ 2025-10-23 09:47:47,197 ] 47 root - INFO - --------------------------------------------------
+[ 2025-10-23 09:47:47,197 ] 52 root - INFO - Starting Data Transformation...
+[ 2025-10-23 09:47:47,197 ] 35 root - INFO - Initializing Data Transformation component.
+[ 2025-10-23 09:47:47,197 ] 92 root - ERROR - FATAL ERROR: Training Pipeline execution failed. Error: DataTransformation.initiate_data_transformation() got an unexpected keyword argument 'train_path'
+[ 2025-10-23 09:47:47,198 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\pipeline\train_pipeline.py] line number [60] error message [DataTransformation.initiate_data_transformation() got an unexpected keyword argument 'train_path']

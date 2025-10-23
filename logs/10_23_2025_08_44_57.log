@@ -1,0 +1,9 @@
+[ 2025-10-23 08:44:57,308 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 08:44:57,309 ] 88 root - INFO - --- Standalone execution started ---
+[ 2025-10-23 08:44:57,309 ] 31 root - INFO - Initializing Data Ingestion component.
+[ 2025-10-23 08:44:57,309 ] 40 root - INFO - Starting data retrieval/read process...
+[ 2025-10-23 08:44:57,309 ] 45 root - INFO - Data Ingestion Artifact Directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact
+[ 2025-10-23 08:44:57,310 ] 57 root - INFO - Data successfully loaded. Shape: (100, 4)
+[ 2025-10-23 08:44:57,332 ] 62 root - INFO - Raw data saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\raw.csv
+[ 2025-10-23 08:44:57,337 ] 71 root - INFO - Train and test data split and saved successfully.
+[ 2025-10-23 08:44:57,337 ] 93 root - INFO - --- Data Ingestion SUCCESSFUL. Artifacts in: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact ---

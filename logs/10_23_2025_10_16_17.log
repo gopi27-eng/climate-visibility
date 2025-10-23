@@ -1,0 +1,40 @@
+[ 2025-10-23 10:16:17,970 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 10:16:19,107 ] 30 root - INFO - =====================================================================
+[ 2025-10-23 10:16:19,107 ] 31 root - INFO - >>>>>>>>>>>>>>>> STARTING TRAINING PIPELINE EXECUTION <<<<<<<<<<<<<<<<<
+[ 2025-10-23 10:16:19,107 ] 32 root - INFO - =====================================================================
+[ 2025-10-23 10:16:19,107 ] 37 root - INFO - Starting Data Ingestion...
+[ 2025-10-23 10:16:19,107 ] 25 root - INFO - Initializing Data Ingestion component.
+[ 2025-10-23 10:16:19,126 ] 34 root - INFO - Starting data retrieval/read process...
+[ 2025-10-23 10:16:19,127 ] 38 root - INFO - Data Ingestion Artifact Directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact
+[ 2025-10-23 10:16:19,127 ] 47 root - INFO - Data successfully loaded. Shape: (100, 4)
+[ 2025-10-23 10:16:19,131 ] 51 root - INFO - Raw data saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\raw.csv
+[ 2025-10-23 10:16:19,133 ] 60 root - INFO - Train and test data split and saved successfully.
+[ 2025-10-23 10:16:19,133 ] 46 root - INFO - Data Ingestion complete. Train Path: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\train.csv, Test Path: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\test.csv
+[ 2025-10-23 10:16:19,133 ] 47 root - INFO - --------------------------------------------------
+[ 2025-10-23 10:16:19,133 ] 52 root - INFO - Starting Data Transformation...
+[ 2025-10-23 10:16:19,137 ] 75 root - INFO - Read train and test data completed.
+[ 2025-10-23 10:16:19,137 ] 37 root - INFO - Defining data transformation steps...
+[ 2025-10-23 10:16:19,137 ] 49 root - INFO - Numerical columns standardization: ['temperature', 'visibility']
+[ 2025-10-23 10:16:19,137 ] 61 root - INFO - ColumnTransformer object successfully created.
+[ 2025-10-23 10:16:19,137 ] 96 root - INFO - Separated features and target variables.
+[ 2025-10-23 10:16:19,138 ] 99 root - INFO - Applying preprocessing object on training and testing dataframes.
+[ 2025-10-23 10:16:19,142 ] 115 root - INFO - Preprocessor object saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact\preprocessor.pkl
+[ 2025-10-23 10:16:19,143 ] 122 root - INFO - Transformed train and test arrays saved.
+[ 2025-10-23 10:16:19,143 ] 65 root - INFO - Data Transformation complete. Preprocessor saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact\preprocessor.pkl
+[ 2025-10-23 10:16:19,143 ] 66 root - INFO - --------------------------------------------------
+[ 2025-10-23 10:16:19,143 ] 71 root - INFO - Starting Model Training and Selection...
+[ 2025-10-23 10:16:19,143 ] 39 root - INFO - Loading training and testing data arrays.
+[ 2025-10-23 10:16:19,148 ] 51 root - INFO - Data loaded and split into features and targets.
+[ 2025-10-23 10:16:19,148 ] 63 root - INFO - Starting model evaluation process.
+[ 2025-10-23 10:16:19,148 ] 30 root - INFO - Training Linear Regression...
+[ 2025-10-23 10:16:19,149 ] 41 root - INFO - Linear Regression Test R2 Score: -0.0109
+[ 2025-10-23 10:16:19,149 ] 30 root - INFO - Training Decision Tree...
+[ 2025-10-23 10:16:19,150 ] 41 root - INFO - Decision Tree Test R2 Score: 1.0000
+[ 2025-10-23 10:16:19,150 ] 30 root - INFO - Training Random Forest...
+[ 2025-10-23 10:16:19,200 ] 41 root - INFO - Random Forest Test R2 Score: 0.8556
+[ 2025-10-23 10:16:19,200 ] 30 root - INFO - Training Gradient Boosting...
+[ 2025-10-23 10:16:19,223 ] 41 root - INFO - Gradient Boosting Test R2 Score: 0.9985
+[ 2025-10-23 10:16:19,223 ] 72 root - INFO - Best model found: Decision Tree with R2 Score: 1.0000
+[ 2025-10-23 10:16:19,223 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\model_training.py] line number [76] error message ['ModelTrainerConfig' object has no attribute 'model_r2_threshold']
+[ 2025-10-23 10:16:19,224 ] 97 root - ERROR - FATAL ERROR: Training Pipeline execution failed. Error: Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\model_training.py] line number [76] error message ['ModelTrainerConfig' object has no attribute 'model_r2_threshold']
+[ 2025-10-23 10:16:19,224 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\pipeline\train_pipeline.py] line number [82] error message [Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\model_training.py] line number [76] error message ['ModelTrainerConfig' object has no attribute 'model_r2_threshold']]

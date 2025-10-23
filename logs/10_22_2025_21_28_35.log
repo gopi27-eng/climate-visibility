@@ -1,0 +1,24 @@
+[ 2025-10-22 21:28:35,774 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 21:28:36,060 ] 138 root - INFO - --- Starting Standalone Model Trainer Test ---
+[ 2025-10-22 21:28:36,061 ] 57 root - INFO - Model Trainer component initialized.
+[ 2025-10-22 21:28:36,061 ] 71 root - INFO - Loading transformed train array from: artifacts/data_transformation_20251022_172615\train.npy
+[ 2025-10-22 21:28:36,073 ] 73 root - INFO - Loading transformed test array from: artifacts/data_transformation_20251022_172615\test.npy
+[ 2025-10-22 21:28:36,076 ] 76 root - INFO - Transformed data loaded successfully.
+[ 2025-10-22 21:28:36,094 ] 32 root - INFO - Training model: Linear Regression
+[ 2025-10-22 21:28:36,233 ] 42 root - INFO - Model Linear Regression R2 Score: 0.3874
+[ 2025-10-22 21:28:36,234 ] 32 root - INFO - Training model: Lasso
+[ 2025-10-22 21:28:36,298 ] 42 root - INFO - Model Lasso R2 Score: 0.0089
+[ 2025-10-22 21:28:36,298 ] 32 root - INFO - Training model: Ridge
+[ 2025-10-22 21:28:36,332 ] 42 root - INFO - Model Ridge R2 Score: 0.3875
+[ 2025-10-22 21:28:36,332 ] 32 root - INFO - Training model: Decision Tree
+[ 2025-10-22 21:28:37,038 ] 42 root - INFO - Model Decision Tree R2 Score: 0.3346
+[ 2025-10-22 21:28:37,038 ] 32 root - INFO - Training model: Random Forest Regressor
+[ 2025-10-22 21:29:16,593 ] 42 root - INFO - Model Random Forest Regressor R2 Score: 0.6253
+[ 2025-10-22 21:29:16,594 ] 32 root - INFO - Training model: Gradient Boosting
+[ 2025-10-22 21:29:27,087 ] 42 root - INFO - Model Gradient Boosting R2 Score: 0.5914
+[ 2025-10-22 21:29:27,087 ] 110 root - INFO - Best model found: Random Forest Regressor (R2 Score: 0.6253)
+[ 2025-10-22 21:29:27,220 ] 114 root - INFO - Best model saved locally to C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_20251022_212836\model.pkl
+[ 2025-10-22 21:29:27,220 ] 37 root - INFO - Attempting to upload file: C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_20251022_212836\model.pkl to S3 bucket: climate-visiblity with key: models/Random Forest Regressor/model.pkl
+[ 2025-10-22 21:29:27,233 ] 1224 botocore.credentials - INFO - Found credentials in environment variables.
+[ 2025-10-22 21:30:21,958 ] 49 root - INFO - Successfully uploaded file. S3 URI: s3://climate-visiblity/models/Random Forest Regressor/model.pkl
+[ 2025-10-22 21:30:21,958 ] 125 root - INFO - Trained model successfully uploaded to S3: s3://climate-visiblity/models/Random Forest Regressor/model.pkl

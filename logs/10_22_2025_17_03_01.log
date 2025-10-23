@@ -1,0 +1,12 @@
+[ 2025-10-22 17:03:01,450 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 17:03:01,570 ] 26 root - INFO - Data Ingestion component initialized and artifact directory created.
+[ 2025-10-22 17:03:01,570 ] 32 root - INFO - Starting data ingestion from MongoDB Atlas.
+[ 2025-10-22 17:03:02,515 ] 37 root - INFO - Successfully connected to MongoDB Atlas.
+[ 2025-10-22 17:03:02,515 ] 61 root - INFO - Attempting to retrieve all records from climate_visiblity.visiblity
+[ 2025-10-22 17:03:19,693 ] 73 root - INFO - Successfully retrieved 75083 records from MongoDB.
+[ 2025-10-22 17:03:19,808 ] 57 root - INFO - Successfully fetched data from MongoDB and converted to DataFrame.
+[ 2025-10-22 17:03:20,017 ] 62 root - INFO - Raw data saved to C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_20251022_170301\raw.csv
+[ 2025-10-22 17:03:20,017 ] 65 root - INFO - Initiating train-test split.
+[ 2025-10-22 17:03:20,243 ] 72 root - INFO - Train data saved to C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_20251022_170301\train.csv
+[ 2025-10-22 17:03:20,243 ] 73 root - INFO - Test data saved to C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_20251022_170301\test.csv
+[ 2025-10-22 17:03:20,243 ] 75 root - INFO - Data Ingestion complete.

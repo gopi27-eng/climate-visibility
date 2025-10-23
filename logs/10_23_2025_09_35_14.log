@@ -1,0 +1,7 @@
+[ 2025-10-23 09:35:14,657 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 09:35:16,065 ] 27 root - INFO - =====================================================================
+[ 2025-10-23 09:35:16,065 ] 28 root - INFO - >>>>>>>>>>>>>>>> STARTING TRAINING PIPELINE EXECUTION <<<<<<<<<<<<<<<<<
+[ 2025-10-23 09:35:16,065 ] 29 root - INFO - =====================================================================
+[ 2025-10-23 09:35:16,065 ] 34 root - INFO - Starting Data Ingestion...
+[ 2025-10-23 09:35:16,065 ] 90 root - ERROR - FATAL ERROR: Training Pipeline execution failed. Error: DataIngestion.__init__() got an unexpected keyword argument 'config'
+[ 2025-10-23 09:35:16,083 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\pipeline\train_pipeline.py] line number [38] error message [DataIngestion.__init__() got an unexpected keyword argument 'config']

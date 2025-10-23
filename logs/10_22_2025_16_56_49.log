@@ -1,0 +1,6 @@
+[ 2025-10-22 16:56:49,765 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 16:56:49,767 ] 170 root - INFO - --- Starting Standalone Data Transformation Test ---
+[ 2025-10-22 16:56:49,767 ] 29 root - INFO - Data Transformation component initialized with custom configuration.
+[ 2025-10-22 16:56:49,767 ] 94 root - INFO - Starting data transformation process.
+[ 2025-10-22 16:56:49,920 ] 100 root - INFO - Train data shape: (60066, 11), Test data shape: (15017, 11)
+[ 2025-10-22 16:56:49,921 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\data_transformation.py] line number [120] error message [Error during data transformation: "['Visibility'] not found in axis"]

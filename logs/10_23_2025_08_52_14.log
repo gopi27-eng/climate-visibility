@@ -1,0 +1,39 @@
+[ 2025-10-23 08:52:14,274 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 08:52:15,365 ] 23 root - INFO - =====================================================================
+[ 2025-10-23 08:52:15,366 ] 24 root - INFO - >>>>>>>>>>>>>>>> STARTING TRAINING PIPELINE EXECUTION <<<<<<<<<<<<<<<<<
+[ 2025-10-23 08:52:15,366 ] 25 root - INFO - =====================================================================
+[ 2025-10-23 08:52:15,366 ] 30 root - INFO - Starting Data Ingestion...
+[ 2025-10-23 08:52:15,366 ] 31 root - INFO - Initializing Data Ingestion component.
+[ 2025-10-23 08:52:15,366 ] 40 root - INFO - Starting data retrieval/read process...
+[ 2025-10-23 08:52:15,366 ] 45 root - INFO - Data Ingestion Artifact Directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact
+[ 2025-10-23 08:52:15,367 ] 57 root - INFO - Data successfully loaded. Shape: (100, 4)
+[ 2025-10-23 08:52:15,368 ] 62 root - INFO - Raw data saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\raw.csv
+[ 2025-10-23 08:52:15,370 ] 71 root - INFO - Train and test data split and saved successfully.
+[ 2025-10-23 08:52:15,370 ] 36 root - INFO - Data Ingestion complete. Artifacts in: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact
+[ 2025-10-23 08:52:15,370 ] 37 root - INFO - --------------------------------------------------
+[ 2025-10-23 08:52:15,370 ] 42 root - INFO - Starting Data Transformation...
+[ 2025-10-23 08:52:15,370 ] 35 root - INFO - Initializing Data Transformation component.
+[ 2025-10-23 08:52:15,370 ] 89 root - INFO - Starting Data Transformation process...
+[ 2025-10-23 08:52:15,373 ] 98 root - INFO - Train data loaded from: C:\sync data\Desktop\climate_visiblity\artifacts\data_ingestion_artifact\train.csv
+[ 2025-10-23 08:52:15,374 ] 64 root - INFO - Categorical columns encoded: ['station_id']
+[ 2025-10-23 08:52:15,374 ] 65 root - INFO - Numerical columns scaled: ['temperature', 'visibility']
+[ 2025-10-23 08:52:15,374 ] 111 root - INFO - Obtained preprocessing object.
+[ 2025-10-23 08:52:15,382 ] 124 root - INFO - Transformed arrays created and stacked with target.
+[ 2025-10-23 08:52:15,382 ] 128 root - INFO - Transformation artifact directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact
+[ 2025-10-23 08:52:15,383 ] 133 root - INFO - Transformed data saved successfully.
+[ 2025-10-23 08:52:15,383 ] 138 root - INFO - Preprocessor object saved to: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact\preprocessor.pkl
+[ 2025-10-23 08:52:15,383 ] 50 root - INFO - Data Transformation complete. Artifacts in: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact
+[ 2025-10-23 08:52:15,383 ] 51 root - INFO - --------------------------------------------------
+[ 2025-10-23 08:52:15,383 ] 56 root - INFO - Starting Model Training and Selection...
+[ 2025-10-23 08:52:15,383 ] 32 root - INFO - Initializing Model Trainer component.
+[ 2025-10-23 08:52:15,383 ] 65 root - INFO - Starting Model Training process...
+[ 2025-10-23 08:52:15,492 ] 74 root - INFO - Transformed data loaded from: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact
+[ 2025-10-23 08:52:15,492 ] 80 root - INFO - Data arrays successfully split into X_train, y_train, X_test, y_test.
+[ 2025-10-23 08:52:15,609 ] 93 root - INFO - Model evaluation report generated: {'Linear Regression': -0.011305140883710818, 'Decision Tree Regressor': 1.0, 'Random Forest Regressor': 0.6023333333333334, 'Gradient Boosting Regressor': 0.9517990095652147}
+[ 2025-10-23 08:52:15,609 ] 105 root - INFO - Best model found: Decision Tree Regressor with R2 Score: 1.0
+[ 2025-10-23 08:52:15,609 ] 109 root - INFO - Model Trainer artifact directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_artifact
+[ 2025-10-23 08:52:15,610 ] 114 root - INFO - Best trained model saved to: C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_artifact\model.pkl
+[ 2025-10-23 08:52:15,610 ] 65 root - INFO - Model Training SUCCESSFUL. Final Model Artifact Status: s3://your-mlops-bucket/Decision Tree Regressor_R2_1.0000
+[ 2025-10-23 08:52:15,610 ] 66 root - INFO - =====================================================================
+[ 2025-10-23 08:52:15,610 ] 67 root - INFO - >>>>>>>>>>>>>>>> TRAINING PIPELINE EXECUTION SUCCESSFUL <<<<<<<<<<<<<<<
+[ 2025-10-23 08:52:15,610 ] 68 root - INFO - =====================================================================

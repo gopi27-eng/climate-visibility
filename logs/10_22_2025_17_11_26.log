@@ -1,0 +1,15 @@
+[ 2025-10-22 17:11:26,216 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 17:11:26,218 ] 152 root - INFO - --- Starting Standalone Data Transformation Test ---
+[ 2025-10-22 17:11:26,219 ] 27 root - INFO - Data Transformation component initialized with custom configuration.
+[ 2025-10-22 17:11:26,219 ] 91 root - INFO - Starting data transformation process.
+[ 2025-10-22 17:11:26,370 ] 97 root - INFO - Train data loaded from: artifacts/data_ingestion\train.csv
+[ 2025-10-22 17:11:26,370 ] 98 root - INFO - Test data loaded from: artifacts/data_ingestion\test.csv
+[ 2025-10-22 17:11:26,394 ] 110 root - INFO - Dropped 'DATE' column before splitting.
+[ 2025-10-22 17:11:26,397 ] 119 root - INFO - Input features and target variables separated.
+[ 2025-10-22 17:11:26,397 ] 56 root - INFO - Numerical features identified: ['DRYBULBTEMPF', 'WETBULBTEMPF', 'DewPointTempF', 'RelativeHumidity', 'WindSpeed', 'StationPressure', 'SeaLevelPressure', 'Precip']
+[ 2025-10-22 17:11:26,397 ] 57 root - INFO - Categorical features identified: ['WindDirection']
+[ 2025-10-22 17:11:26,397 ] 80 root - INFO - Preprocessing ColumnTransformer object created successfully.
+[ 2025-10-22 17:11:26,397 ] 124 root - INFO - Applying preprocessing object to training data (fit_transform)...
+[ 2025-10-22 17:11:26,467 ] 127 root - INFO - Applying preprocessing object to testing data (transform)...
+[ 2025-10-22 17:11:26,499 ] 134 root - INFO - Data transformed and combined into numpy arrays.
+[ 2025-10-22 17:11:26,501 ] 138 root - INFO - Preprocessor object saved to C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_20251022_171126\preprocessor.pkl

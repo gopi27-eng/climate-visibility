@@ -1,0 +1,11 @@
+[ 2025-10-23 09:28:59,288 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 09:28:59,295 ] 46 root - INFO - Starting model training process...
+[ 2025-10-23 09:28:59,295 ] 52 root - INFO - Dummy data created successfully.
+[ 2025-10-23 09:28:59,296 ] 59 root - INFO - Linear Regression Model training complete.
+[ 2025-10-23 09:28:59,296 ] 36 root - INFO - Object saved successfully to C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_artifact\model.pkl
+[ 2025-10-23 09:28:59,296 ] 67 root - INFO - Model saved locally at: C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_artifact\model.pkl
+[ 2025-10-23 09:28:59,319 ] 70 root - INFO - Initiating model upload to S3...
+[ 2025-10-23 09:28:59,319 ] 21 root - INFO - Initializing Boto3 S3 client in region: eu-north-1...
+[ 2025-10-23 09:28:59,426 ] 51 root - INFO - Attempting to upload C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_artifact\model.pkl to s3://climate-visiblity/model.pkl
+[ 2025-10-23 09:29:06,077 ] 57 root - INFO - File uploaded successfully. S3 URI: s3://climate-visiblity/model.pkl
+[ 2025-10-23 09:29:06,079 ] 79 root - INFO - Successfully trained and uploaded model! S3 URI: s3://climate-visiblity/model.pkl

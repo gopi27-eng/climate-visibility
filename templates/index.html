@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate Visibility Prediction</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #007bff;
+            text-align: center;
+            border-bottom: 2px solid #ccc;
+            padding-bottom: 10px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+        input[type="number"] {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            background-color: #28a745;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+        input[type="submit"]:hover {
+            background-color: #218838;
+        }
+        .prediction {
+            margin-top: 25px;
+            padding: 15px;
+            background-color: #e9f7e9;
+            border: 1px solid #28a745;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Climate Visibility Predictor (Aviation Focus)</h1>
+
+        <form action="{{ url_for('predict') }}" method="POST">
+            
+            <p>Enter the meteorological features as required by your mentor's model:</p>
+
+            <div>
+                <label for="drybulbtempf">1. DRYBULBTEMPF (Fahrenheit):</label>
+                <input type="number" step="0.01" id="drybulbtempf" name="drybulbtempf" required>
+            </div>
+            
+            <div>
+                <label for="relativehumidity">2. Relative Humidity (%):</label>
+                <input type="number" step="0.01" id="relativehumidity" name="relativehumidity" required>
+            </div>
+            
+            <div>
+                <label for="windspeed">3. Wind Speed:</label>
+                <input type="number" step="0.01" id="windspeed" name="windspeed" required>
+            </div>
+
+            <div>
+                <label for="winddirection">4. Wind Direction (Degrees):</label>
+                <input type="number" step="0.01" id="winddirection" name="winddirection" required>
+            </div>
+
+            <div>
+                <label for="sealevelpressure">5. Sea Level Pressure:</label>
+                <input type="number" step="0.01" id="sealevelpressure" name="sealevelpressure" required>
+            </div>
+
+            <input type="submit" value="Get Prediction">
+        </form>
+
+        {% if prediction_text %}
+            <div class="prediction">
+                {{ prediction_text }}
+            </div>
+        {% endif %}
+    </div>
+
+</body>
+</html>

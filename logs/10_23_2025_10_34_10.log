@@ -1,0 +1,5 @@
+[ 2025-10-23 10:34:10,864 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 10:34:10,867 ] 33 root - INFO - Loading model and preprocessor artifacts...
+[ 2025-10-23 10:34:11,748 ] 43 root - INFO - Artifacts loaded successfully.
+[ 2025-10-23 10:34:11,761 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-10-23 10:34:11,763 ] 97 werkzeug - INFO -  * Debugger PIN: 145-459-950

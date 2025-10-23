@@ -1,0 +1,20 @@
+[ 2025-10-22 17:32:05,151 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 17:32:05,152 ] 125 root - INFO - --- Starting Standalone Model Trainer Test ---
+[ 2025-10-22 17:32:05,152 ] 57 root - INFO - Model Trainer component initialized.
+[ 2025-10-22 17:32:05,152 ] 70 root - INFO - Loading transformed train array from: artifacts/data_transformation_20251022_172615\train.npy
+[ 2025-10-22 17:32:05,190 ] 72 root - INFO - Loading transformed test array from: artifacts/data_transformation_20251022_172615\test.npy
+[ 2025-10-22 17:32:05,215 ] 75 root - INFO - Transformed data loaded successfully.
+[ 2025-10-22 17:32:05,216 ] 31 root - INFO - Training model: Linear Regression
+[ 2025-10-22 17:32:05,309 ] 41 root - INFO - Model Linear Regression R2 Score: 0.3874
+[ 2025-10-22 17:32:05,309 ] 31 root - INFO - Training model: Lasso
+[ 2025-10-22 17:32:05,398 ] 41 root - INFO - Model Lasso R2 Score: 0.0089
+[ 2025-10-22 17:32:05,398 ] 31 root - INFO - Training model: Ridge
+[ 2025-10-22 17:32:05,455 ] 41 root - INFO - Model Ridge R2 Score: 0.3875
+[ 2025-10-22 17:32:05,455 ] 31 root - INFO - Training model: Decision Tree
+[ 2025-10-22 17:32:05,849 ] 41 root - INFO - Model Decision Tree R2 Score: 0.3213
+[ 2025-10-22 17:32:05,849 ] 31 root - INFO - Training model: Random Forest Regressor
+[ 2025-10-22 17:32:33,980 ] 41 root - INFO - Model Random Forest Regressor R2 Score: 0.6284
+[ 2025-10-22 17:32:33,980 ] 31 root - INFO - Training model: Gradient Boosting
+[ 2025-10-22 17:32:40,386 ] 41 root - INFO - Model Gradient Boosting R2 Score: 0.5913
+[ 2025-10-22 17:32:40,386 ] 111 root - INFO - Best model found: Random Forest Regressor (R2 Score: 0.6284)
+[ 2025-10-22 17:32:40,440 ] 115 root - INFO - Best model saved to C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_20251022_173205\model.pkl

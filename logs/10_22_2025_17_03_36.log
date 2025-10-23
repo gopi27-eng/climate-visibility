@@ -1,0 +1,5 @@
+[ 2025-10-22 17:03:36,643 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 17:03:36,644 ] 157 root - INFO - --- Starting Standalone Data Transformation Test ---
+[ 2025-10-22 17:03:36,644 ] 28 root - INFO - Data Transformation component initialized with custom configuration.
+[ 2025-10-22 17:03:36,644 ] 93 root - INFO - Starting data transformation process.
+[ 2025-10-22 17:03:36,645 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\data_transformation.py] line number [96] error message [Error during data transformation: [Errno 2] No such file or directory: 'artifacts/data_ingestion_20251022_163018\\train.csv']

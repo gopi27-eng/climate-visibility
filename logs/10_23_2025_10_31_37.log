@@ -1,0 +1,6 @@
+[ 2025-10-23 10:31:37,409 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 10:31:37,412 ] 33 root - INFO - Loading model and preprocessor artifacts...
+[ 2025-10-23 10:31:38,269 ] 43 root - INFO - Artifacts loaded successfully.
+[ 2025-10-23 10:31:38,280 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-10-23 10:31:38,282 ] 97 werkzeug - INFO -  * Debugger PIN: 145-459-950
+[ 2025-10-23 10:34:09,989 ] 97 werkzeug - INFO -  * Detected change in 'C:\\sync data\\Desktop\\climate_visiblity\\app.py', reloading

@@ -1,0 +1,6 @@
+[ 2025-10-22 16:17:08,261 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 16:17:08,264 ] 95 root - INFO - --- Starting Standalone MongoDB Operation Test ---
+[ 2025-10-22 16:17:09,228 ] 37 root - INFO - Successfully connected to MongoDB Atlas.
+[ 2025-10-22 16:17:09,228 ] 61 root - INFO - Attempting to retrieve all records from climate_visiblity.visiblity
+[ 2025-10-22 16:17:09,271 ] 71 root - WARNING - Collection visiblity in climate_visiblity is empty.
+[ 2025-10-22 16:17:09,271 ] 73 root - INFO - Successfully retrieved 0 records from MongoDB.

@@ -1,0 +1,26 @@
+```gitignore
+# Python Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Environment
+venv/
+env/
+myven/ # Your virtual environment folder
+.env
+.DS_Store
+
+# IDE and OS Files
+.idea/
+.vscode/
+Thumbs.db
+
+# ML Model Artifacts (CRITICAL)
+# These files are large and regenerated during training. They should NOT be tracked.
+artifacts/
+*.pkl
+*.h5
+*.joblib

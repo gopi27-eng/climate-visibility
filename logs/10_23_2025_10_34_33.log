@@ -1,0 +1,10 @@
+[ 2025-10-23 10:34:33,883 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 10:34:33,884 ] 33 root - INFO - Loading model and preprocessor artifacts...
+[ 2025-10-23 10:34:34,508 ] 43 root - INFO - Artifacts loaded successfully.
+[ 2025-10-23 10:34:34,517 ] 97 werkzeug - WARNING -  * Debugger is active!
+[ 2025-10-23 10:34:34,519 ] 97 werkzeug - INFO -  * Debugger PIN: 145-459-950
+[ 2025-10-23 10:34:38,744 ] 97 werkzeug - INFO - 127.0.0.1 - - [23/Oct/2025 10:34:38] "GET / HTTP/1.1" 200 -
+[ 2025-10-23 10:34:38,775 ] 97 werkzeug - INFO - 127.0.0.1 - - [23/Oct/2025 10:34:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+[ 2025-10-23 10:35:36,271 ] 75 root - INFO - Input data received: [{'temperature': 29.98, 'visibility': 2.89, 'humidity': 0.28}]
+[ 2025-10-23 10:35:36,280 ] 86 root - INFO - Prediction made: 0.0
+[ 2025-10-23 10:35:36,281 ] 97 werkzeug - INFO - 127.0.0.1 - - [23/Oct/2025 10:35:36] "POST /predict HTTP/1.1" 200 -

@@ -1,0 +1,10 @@
+[ 2025-10-23 10:31:36,106 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 10:31:36,106 ] 33 root - INFO - Loading model and preprocessor artifacts...
+[ 2025-10-23 10:31:36,863 ] 43 root - INFO - Artifacts loaded successfully.
+[ 2025-10-23 10:31:36,927 ] 97 werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.157.139.35:5000
+[ 2025-10-23 10:31:36,927 ] 97 werkzeug - INFO - [33mPress CTRL+C to quit[0m
+[ 2025-10-23 10:31:36,929 ] 97 werkzeug - INFO -  * Restarting with stat
+[ 2025-10-23 10:34:10,181 ] 97 werkzeug - INFO -  * Restarting with stat

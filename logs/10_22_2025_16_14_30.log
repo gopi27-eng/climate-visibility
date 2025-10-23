@@ -1,0 +1,8 @@
+[ 2025-10-22 16:14:30,804 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 16:14:30,913 ] 26 root - INFO - Data Ingestion component initialized and artifact directory created.
+[ 2025-10-22 16:14:30,913 ] 32 root - INFO - Starting data ingestion from MongoDB Atlas.
+[ 2025-10-22 16:14:31,929 ] 37 root - INFO - Successfully connected to MongoDB Atlas.
+[ 2025-10-22 16:14:31,929 ] 61 root - INFO - Attempting to retrieve all records from climate_visiblity.visiblity
+[ 2025-10-22 16:14:31,978 ] 71 root - WARNING - Collection visiblity in climate_visiblity is empty.
+[ 2025-10-22 16:14:31,998 ] 73 root - INFO - Successfully retrieved 0 records from MongoDB.
+[ 2025-10-22 16:14:31,998 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\data_ingestion.py] line number [46] error message [Error during Data Ingestion: 'NoneType' object has no attribute 'tb_frame']

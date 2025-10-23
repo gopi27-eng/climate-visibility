@@ -1,0 +1,25 @@
+[ 2025-10-22 18:04:57,478 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-22 18:04:57,640 ] 138 root - INFO - --- Starting Standalone Model Trainer Test ---
+[ 2025-10-22 18:04:57,641 ] 57 root - INFO - Model Trainer component initialized.
+[ 2025-10-22 18:04:57,641 ] 71 root - INFO - Loading transformed train array from: artifacts/data_transformation_20251022_172615\train.npy
+[ 2025-10-22 18:04:57,655 ] 73 root - INFO - Loading transformed test array from: artifacts/data_transformation_20251022_172615\test.npy
+[ 2025-10-22 18:04:57,658 ] 76 root - INFO - Transformed data loaded successfully.
+[ 2025-10-22 18:04:57,676 ] 32 root - INFO - Training model: Linear Regression
+[ 2025-10-22 18:04:57,745 ] 42 root - INFO - Model Linear Regression R2 Score: 0.3874
+[ 2025-10-22 18:04:57,745 ] 32 root - INFO - Training model: Lasso
+[ 2025-10-22 18:04:57,793 ] 42 root - INFO - Model Lasso R2 Score: 0.0089
+[ 2025-10-22 18:04:57,793 ] 32 root - INFO - Training model: Ridge
+[ 2025-10-22 18:04:57,818 ] 42 root - INFO - Model Ridge R2 Score: 0.3875
+[ 2025-10-22 18:04:57,818 ] 32 root - INFO - Training model: Decision Tree
+[ 2025-10-22 18:04:58,216 ] 42 root - INFO - Model Decision Tree R2 Score: 0.3324
+[ 2025-10-22 18:04:58,216 ] 32 root - INFO - Training model: Random Forest Regressor
+[ 2025-10-22 18:05:26,662 ] 42 root - INFO - Model Random Forest Regressor R2 Score: 0.6243
+[ 2025-10-22 18:05:26,662 ] 32 root - INFO - Training model: Gradient Boosting
+[ 2025-10-22 18:05:34,889 ] 42 root - INFO - Model Gradient Boosting R2 Score: 0.5913
+[ 2025-10-22 18:05:34,889 ] 110 root - INFO - Best model found: Random Forest Regressor (R2 Score: 0.6243)
+[ 2025-10-22 18:05:34,949 ] 114 root - INFO - Best model saved locally to C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_20251022_180457\model.pkl
+[ 2025-10-22 18:05:34,949 ] 37 root - INFO - Attempting to upload file: C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_20251022_180457\model.pkl to S3 bucket: climate_visiblity with key: models/Random Forest Regressor/model.pkl
+[ 2025-10-22 18:05:34,958 ] 1224 botocore.credentials - INFO - Found credentials in environment variables.
+[ 2025-10-22 18:05:37,424 ] 54 root - ERROR - Failed to upload file to S3. Check credentials, region, and bucket name. Error: Failed to upload C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_20251022_180457\model.pkl to climate_visiblity/models/Random Forest Regressor/model.pkl: An error occurred (NoSuchBucket) when calling the CreateMultipartUpload operation: The specified bucket does not exist
+[ 2025-10-22 18:05:37,424 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\utils\s3_utils.py] line number [46] error message [Failed to upload file to S3. Check credentials, region, and bucket name. Error: Failed to upload C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_20251022_180457\model.pkl to climate_visiblity/models/Random Forest Regressor/model.pkl: An error occurred (NoSuchBucket) when calling the CreateMultipartUpload operation: The specified bucket does not exist]
+[ 2025-10-22 18:05:37,424 ] 33 ClimateVisibilityLogger - ERROR - Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\components\model_training.py] line number [121] error message [Error during model training: Error occurred in python script name [C:\sync data\Desktop\climate_visiblity\src\utils\s3_utils.py] line number [46] error message [Failed to upload file to S3. Check credentials, region, and bucket name. Error: Failed to upload C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_20251022_180457\model.pkl to climate_visiblity/models/Random Forest Regressor/model.pkl: An error occurred (NoSuchBucket) when calling the CreateMultipartUpload operation: The specified bucket does not exist]]

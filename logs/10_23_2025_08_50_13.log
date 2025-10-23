@@ -1,0 +1,11 @@
+[ 2025-10-23 08:50:13,696 ] 33 ClimateVisibilityLogger - INFO - Logger configuration successfully initialized.
+[ 2025-10-23 08:50:13,696 ] 130 root - INFO - --- Standalone execution of Model Trainer started ---
+[ 2025-10-23 08:50:13,696 ] 32 root - INFO - Initializing Model Trainer component.
+[ 2025-10-23 08:50:13,696 ] 65 root - INFO - Starting Model Training process...
+[ 2025-10-23 08:50:13,892 ] 74 root - INFO - Transformed data loaded from: C:\sync data\Desktop\climate_visiblity\artifacts\data_transformation_artifact
+[ 2025-10-23 08:50:13,892 ] 80 root - INFO - Data arrays successfully split into X_train, y_train, X_test, y_test.
+[ 2025-10-23 08:50:14,026 ] 93 root - INFO - Model evaluation report generated: {'Linear Regression': -0.011305140883710818, 'Decision Tree Regressor': 1.0, 'Random Forest Regressor': 0.4946250000000001, 'Gradient Boosting Regressor': 0.9518680717282975}
+[ 2025-10-23 08:50:14,027 ] 105 root - INFO - Best model found: Decision Tree Regressor with R2 Score: 1.0
+[ 2025-10-23 08:50:14,027 ] 109 root - INFO - Model Trainer artifact directory ensured: C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_artifact
+[ 2025-10-23 08:50:14,028 ] 114 root - INFO - Best trained model saved to: C:\sync data\Desktop\climate_visiblity\artifacts\model_trainer_artifact\model.pkl
+[ 2025-10-23 08:50:14,028 ] 145 root - INFO - --- Model Training SUCCESSFUL. Best model URI: s3://your-mlops-bucket/Decision Tree Regressor_R2_1.0000 ---
